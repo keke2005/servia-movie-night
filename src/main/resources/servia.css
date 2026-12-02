@@ -1,0 +1,293 @@
+/* Scroll Pane */
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: #101b20;
+    -fx-pref-width: 7px;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #30454d;
+    -fx-background-radius: 8px;
+}
+
+.scroll-pane .scroll-bar:vertical .track {
+    -fx-background-color: #101b20;
+}
+
+.scroll-pane .scroll-bar .increment-button,
+.scroll-pane .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-pane .scroll-bar .increment-arrow,
+.scroll-pane .scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+
+/* Main Layout */
+
+.main-root {
+    -fx-background-color: #101b20;
+}
+
+.main-side {
+    -fx-background-color: #142127;
+    -fx-border-color: transparent #26373e transparent transparent;
+}
+
+.main-logo {
+    -fx-text-fill: #f4c95a;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.main-bottom {
+    -fx-text-fill: #94a7ac;
+    -fx-font-size: 11px;
+}
+
+.main-item {
+    -fx-text-fill: #d5dfe2;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.main-shell {
+    -fx-background-color: #101b20;
+}
+
+
+/* Navigation and Search */
+
+.main-selector {
+    -fx-background-color: #24343b;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.main-query {
+    -fx-background-color: #24343b;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #93a6ab;
+    -fx-padding: 12;
+}
+
+.main-profile {
+    -fx-text-fill: #e5eef0;
+    -fx-font-size: 12px;
+}
+
+.main-menu {
+    -fx-text-fill: #f4c95a;
+    -fx-font-size: 22px;
+    -fx-cursor: hand;
+}
+
+.main-pagescroll {
+    -fx-background: #101b20;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+
+/* Hero Section */
+
+.main-hero {
+    -fx-background-color: #18262c;
+    -fx-background-radius: 15;
+}
+
+.main-chips {
+    -fx-text-fill: #f4c95a;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.main-name {
+    -fx-text-fill: white;
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+}
+
+.main-desc {
+    -fx-text-fill: #e3e8e9;
+    -fx-font-size: 13px;
+}
+
+.main-count {
+    -fx-text-fill: #9daeb4;
+    -fx-font-size: 12px;
+}
+
+
+/* Movie Categories */
+
+.main-scroll {
+    -fx-background: #101b20;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.main-l {
+    -fx-text-fill: #f4f6f7;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.main-l-2 {
+    -fx-text-fill: white;
+    -fx-background-color: #26363c;
+    -fx-background-radius: 9;
+    -fx-cursor: hand;
+}
+
+.main-box {
+    -fx-background-color: #101b20;
+}
+
+
+/* Settings and Movie Details */
+
+.main-sound {
+    -fx-text-fill: white;
+}
+
+.main-l-3 {
+    -fx-text-fill: #b7c9cd;
+    -fx-font-size: 15px;
+}
+
+.main-details {
+    -fx-background-color: #101b20;
+}
+
+.main-scroll-2 {
+    -fx-background: #101b20;
+    -fx-background-color: #101b20;
+}
+
+
+/* Custom Buttons */
+
+.custombutton-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.custombutton-control {
+    -fx-background-color: #30454d;
+    -fx-background-radius: 5;
+}
+
+
+/* Trailer Player */
+
+.playerview-page {
+    -fx-background-color: #141414;
+}
+
+.playerview-title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.playerview-videoarea {
+    -fx-background-color: black;
+}
+
+.playerview-failure {
+    -fx-text-fill: #ffb4a9;
+    -fx-padding: 18;
+}
+
+
+/* Loading Animation */
+
+.loadinganimation-control {
+    -fx-background-color: rgba(0, 0, 0, 0.88);
+}
+
+.loadinganimation-text {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+
+/* Movie Cards */
+
+.moviecard-control {
+    -fx-background-color: #18262c;
+    -fx-background-radius: 5;
+    -fx-padding: 6;
+}
+
+.moviecard-overlay {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(0, 0, 0, 0.72);
+    -fx-padding: 8px;
+}
+
+.moviecard-title {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+
+/* Genre Tabs */
+
+.genre-tab,
+.genre-active {
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.genre-tab {
+    -fx-background-color: #26363c;
+    -fx-text-fill: white;
+}
+
+.genre-active {
+    -fx-background-color: #f4c95a;
+    -fx-text-fill: #101b20;
+}
+
+
+/* Hover Effects */
+
+.main-item:hover {
+    -fx-background-color: #293d44;
+    -fx-text-fill: white;
+}
+
+.custombutton-control:hover {
+    -fx-background-color: #f4c95a;
+}
+
+
+/* Details Link */
+
+.details-link {
+    -fx-text-fill: #f4c95a;
+    -fx-cursor: hand;
+    -fx-font-size: 11px;
+}
+
+.custombutton-control:hover .custombutton-label {
+    -fx-text-fill: #101b20;
+}

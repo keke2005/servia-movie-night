@@ -1,0 +1,33 @@
+.root,
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: #141414;
+}
+
+.label {
+    -fx-text-fill: white;
+}
+
+.brand {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e50914;
+}
+
+.heading {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.scroll-bar {
+    -fx-background-color: #202020;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #555555;
+}
+
+.text-field {
+    -fx-background-color: #303030;
+    -fx-text-fill: white;
+}
