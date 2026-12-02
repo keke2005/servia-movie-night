@@ -1,27 +1,51 @@
-# Servia Movie Night — No Login Edition
+# Servia Movie Night
 
-JavaFX 21 + Maven, built from the uploaded Servia Movie Night project. The application opens directly to the movie dashboard, without login or registration.
-
-## Run
-
-Java 21 and Maven required. Open the `movie-night-maven` directory and run:
-
-```bash
-mvn clean javafx:run
-```
+Servia Movie Night is a JavaFX movie streaming demo application that allows users to browse movies and watch YouTube trailers without login or registration.
 
 ## Features
 
-- Home with rotating featured banner, 3 genres and 8 movie trailers per genre
-- Five visible cards on larger desktop widths; fewer cards on smaller windows, with arrow scrolling
-- Search, genre filters, hover animations and movie details
-- YouTube trailer player inside JavaFX WebView, custom controls and loading animation
-- Favourites and Recently Watched saved locally to `~/.servia-movie-night/guest.properties`
-- Trending, Coming Soon (placeholder), Settings, My Library and Support sections
-- Compact navigation menu on narrow windows; dark scrollbars
-- No JavaFX `Button` class used
+- Three movie categories: Action, Comedy and Drama.
+- Eight movies per category.
+- Five visible movie cards on larger screens with horizontal scrolling.
+- Rotating featured movie banner.
+- Movie search and genre filters.
+- Interactive hover effects.
+- YouTube trailer playback.
+- Play, pause, mute and fullscreen controls.
+- Custom loading animation.
+- Favourites and recently watched movies.
+- Responsive layout and custom CSS.
+- Custom controls without using the JavaFX Button class.
+
+## Technologies Used
+
+- Java 21
+- JavaFX
+- CSS
+- JavaFX WebView
+- IntelliJ IDEA
+- Git and GitHub
+
+## How to Run
+
+1. Open the project in IntelliJ IDEA.
+2. Configure Java 21 as the project SDK.
+3. Download and configure the JavaFX 21 SDK.
+4. Create an Application run configuration.
+5. Set the main class to `com.example.movienight.Main`.
+6. Configure the JavaFX module path and required modules in VM options.
+7. Click the green Run button.
 
 ## Notes
+
+- An internet connection is required to stream YouTube trailers.
+- Favourites and recently watched movies are stored locally.
+- No account or database is required.
+- The Coming Soon section is a placeholder.
+
+## Project Purpose
+
+This application was developed as a group assignment for Interactive Multimedia at Limkokwing University of Creative Technology.
 
 Internet is required for YouTube trailers and remote thumbnails. Embedded YouTube playback depends on WebView codec support and individual video embed permissions. `ERROR_MEDIA_INVALID` may be logged by JavaFX WebKit even when playback works. Some navigation sections are demonstrations, not online services. This application does not host full movies.
 
